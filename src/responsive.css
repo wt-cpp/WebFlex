@@ -1,0 +1,104 @@
+@media (hover:hover) {
+  nav button:hover { color: #bbb }
+  .btn.primary:hover { background: #ddd }
+  .btn.secondary:hover, .popover button:hover { background: #444 }
+  .icon:hover, .scroll-btn:hover { background: #ffffff26 }
+  .list-btn:hover { border-color: white }
+  .text-button:hover, a:hover { color: #ccc; text-decoration: underline }
+  .card:hover { transform: scale(1.037); z-index: 1; box-shadow: 0 4px 14px #000a }
+  .dot:hover::before { background: #ddd }
+}
+@media (max-width:1170px) {
+  :root { --count: 4 }
+  .hero-copy { max-width: 45vw }
+  .hero .charge { width: 41vw }
+  .hero-bg.bg-charge { object-position: 30% }
+  .hero-nav { bottom: 6.4vw }
+  header, nav { gap: 20px }
+  header:has(.searchbox) nav { display: none }
+}
+@media (max-width:940px) {
+  :root { --count: 3; --button: 42px }
+  .hero-copy { max-width: 54vw }
+  .hero .charge { width: 49vw }
+  .hero-bg.bg-charge { object-position: 35% }
+  .hero { height: 510px }
+  .hero::before { background: linear-gradient(90deg, #050505ed, #05050565 55%, transparent) }
+  .hero-nav { bottom: 6vw }
+  .hero-copy p { font-size: 15px }
+  .hero .sprite-fright { font-size: .78em }
+  .hero .singularity { font-size: .48em }
+  nav { display: none }
+  .mobile-menu { display: flex }
+  .mobile-menu > button { gap: 5px; font-weight: 600; height: 40px }
+  .mobile-menu .popover { left: 0; right: auto }
+  .searchbox input { width: 26vw }
+  .picture .title-art.personal { font-size: 15px }
+}
+@media (max-width:700px) {
+  :root { --count: 2; --gutter: 5vw; --gap: 9px }
+  header { height: 62px; gap: 18px }
+  .brand { font-size: 27px }
+  .tools { gap: 4px }
+  .tools .icon { width: 34px }
+  .tools .icon svg { width: 21px }
+  .tools i { width: 7px; height: 7px; top: 8px; right: 5px }
+  .profile .avatar { width: 29px }
+  .profile span { display: none }
+  header:has(.searchbox) :is(.mobile-menu, .anchor) { display: none }
+  header:has(.searchbox) .tools { flex: 1 }
+  .searchbox { flex: 1; min-width: 0 }
+  .searchbox input { flex: 1; min-width: 0; font-size: 16px }
+  .hero { height: clamp(510px, 74svh, 650px); padding: 0 var(--gutter) 68px; align-items: flex-end }
+  .hero-bg, .hero::before, .hero::after { height: 100% }
+  .hero-bg { object-position: 67% center; height: 72% }
+  .hero-bg.bg-charge { object-position: 56% center }
+  .hero-bg.bg-sintel { object-position: 86% center }
+  .hero::before { background: linear-gradient(transparent 17%, #05050533 38%, #101010 72%) }
+  .hero::after { background: linear-gradient(transparent 28%, #10101040 40%, #101010 77%) }
+  .hero-copy { max-width: none; width: 100%; text-align: center }
+  .hero-copy p { font-size: 14px; margin: 13px auto 20px; line-height: 1.45; text-wrap: balance; max-width: 31em }
+  .hero h1 { margin: 12px auto 16px; font-size: min(15vw,80px) }
+  .hero .charge { width: min(76vw, 365px); margin-inline: auto }
+  .hero .singularity { font-size: .59em }
+  .eyebrow { font-size: 12px }
+  .hero .meta, .hero .actions, .eyebrow { justify-content: center }
+  .meta, .detail-content .meta { font-size: 13px }
+  .hero-nav { bottom: 16px; left: 0; right: 0; justify-content: center; --button: 30px }
+  .hero-nav .icon { border: none; background: none }
+  .hero-nav .icon:first-child { margin-right: 3px }
+  .hero-nav .icon:last-child { margin-left: 3px }
+  .dot { width: 19px }
+  .dot::before { width: 6px; height: 6px }
+  .dot[aria-pressed=true]::before { width: 8px; height: 8px }
+  .scroller .card { flex-basis: 41vw }
+  .scroll-btn { display: none }
+  .shelf h2 { font-size: 19px }
+  .shelf { margin-bottom: 21px }
+  .collection { padding-top: 90px }
+  .collection-top .btn { font-size: 14px; padding: 0 12px; height: 39px }
+  .collection h1 { font-size: 24px }
+  .note, .empty p { font-size: 14px }
+  .empty { margin-top: 65px }
+  .detail-art { aspect-ratio: 1.6 }
+  .detail-content { margin-top: -36px }
+  .detail-content .text-button { font-size: 13px }
+  .detail-content .btn { padding: 0 18px }
+  .volume { display: none }
+  .control-row select { padding: 6px; font-size: 13px }
+  .player-top { gap: 8px; padding-top: 16px }
+  .controls { padding-bottom: max(20px, env(safe-area-inset-bottom)) }
+  .timeline { gap: 12px }
+}
+@media (max-width:390px) {
+  header { gap: 17px }
+  .tools { gap: 0 }
+  .hero .btn { padding-inline: 1.15em; font-size: 15px }
+  .hero-copy p { font-size: 13px }
+  .actions { gap: 9px }
+  .profile { margin-left: 2px }
+  .notifications { min-width: min(280px, 85vw) }
+}
+@media (prefers-reduced-motion:reduce) {
+  *, *::after, *::before { transition: none !important; scroll-behavior: auto !important; animation: none !important }
+}

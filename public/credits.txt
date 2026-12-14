@@ -1,0 +1,339 @@
+WEBFLEX
+Film and artwork credits
+
+Films stream unchanged from Blender’s public video host. Cover images are
+Blender Studio project headers, except for Charge (a frame at 01:21).
+WebFlex resizes, converts and crops artwork for display and overlays its own
+title lettering. The artwork retains the Creative Commons terms listed below.
+WebFlex is an independent project.
+
+Charge (2022)
+© Blender Foundation | studio.blender.org
+https://studio.blender.org/projects/charge/
+https://video.blender.org/w/04da454b-9893-4184-98f3-248d00625efe
+CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+Sintel (2010)
+© Blender Foundation | sintel.org
+https://studio.blender.org/projects/sintel/
+https://video.blender.org/w/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40
+https://studio.blender.org/files/public/header/project/c0/91/c091f1c8d6aacd18e0285989b69587d3.png
+CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+Spring (2019)
+© Blender Foundation | cloud.blender.org/spring
+https://studio.blender.org/projects/spring/
+https://video.blender.org/w/3d95fb3d-c866-42c8-9db1-fe82f48ccb95
+https://studio.blender.org/files/public/header/project/e5/0f/e50f13c31a485f3a05d4983f1b4ab7ee.png
+CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+Tears of Steel (2012)
+© Blender Foundation | tearsofsteel.org
+https://studio.blender.org/projects/tears-of-steel/
+https://video.blender.org/w/8533ea43-4271-4a57-9694-e9d0b35e1aa1
+https://studio.blender.org/files/public/header/project/ff/67/ff6786ca1342e226ffb64ddbf6a31e52.png
+CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+Sprite Fright (2021)
+© Blender Foundation | studio.blender.org
+https://studio.blender.org/projects/sprite-fright/
+https://video.blender.org/w/a69d68a5-a0e0-4a80-9d66-49f093c97aaf
+https://studio.blender.org/files/public/header/project/ff/3d/ff3d8a8048e767cbc92d6489404924b2.jpg
+CC BY 1.0 - https://creativecommons.org/licenses/by/1.0/
+
+Big Buck Bunny (2008)
+© Blender Foundation | bigbuckbunny.org
+https://studio.blender.org/projects/big-buck-bunny/
+https://video.blender.org/w/6402b77c-b61f-4a06-96ca-c8420a2becf4
+https://studio.blender.org/files/public/header/project/85/26/8526e0d9b7829daaf03a650174bebd15.png
+CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+Singularity (2026)
+© Blender Foundation | studio.blender.org
+https://studio.blender.org/projects/singularity/
+https://video.blender.org/w/1ba07bbb-1456-4293-99a6-833fa450eda0
+https://studio.blender.org/files/public/header/project/77/d2/77d22fd704cf7ee46e009032d2d906a6.webp
+CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+Wing It! (2023)
+© Blender Foundation | studio.blender.org
+https://studio.blender.org/projects/wing-it/
+https://video.blender.org/w/bd0084a5-1d26-4816-ab5e-1bad9e2fb990
+https://studio.blender.org/files/public/header/project/1c/60/1c60961bd2b161e546343de8022b05c9.jpg
+CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+Coffee Run (2020)
+© Blender Foundation | studio.blender.org
+https://studio.blender.org/projects/coffee-run/
+https://video.blender.org/w/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1
+https://studio.blender.org/files/public/header/project/7a/43/7a43fa6b0bc44e62f1cbb21473800e07.png
+CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+Hero (2018)
+© Blender Foundation | studio.blender.org
+https://studio.blender.org/projects/hero/
+https://video.blender.org/w/3eb93cab-79a2-4fd5-a636-d42e5c59ddea
+https://studio.blender.org/files/public/header/project/2e/cb/2ecb2976719298685517e7a559f7f770.png
+CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
+
+Elephants Dream (2006)
+© Blender Foundation | Orange Open Movie Project | orange.blender.org
+https://studio.blender.org/projects/elephants-dream/
+https://video.blender.org/w/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5
+https://studio.blender.org/files/public/header/project/8b/d7/8bd7d4c5b572890a86299ff40813a201.png
+CC BY 2.5 - https://creativecommons.org/licenses/by/2.5/
+
+Caminandes: Gran Dillama (2013)
+© Blender Foundation | caminandes.com
+https://studio.blender.org/projects/caminandes-2/
+https://video.blender.org/w/fb70d459-48d2-4db5-adba-813c84f9200a
+https://studio.blender.org/files/public/header/project/57/82/578225d0072b436d065474797d4f6517.png
+CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0/
+
+Glass Half (2015)
+© Blender Foundation | studio.blender.org
+https://studio.blender.org/projects/glass-half/
+https://video.blender.org/w/64222c8a-c4c7-4b3b-9850-7fb2078edcf6
+https://studio.blender.org/files/public/header/project/55/fe/55fe87e01cb1c1404fd0ca3dbce4f536.png
+CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+Caminandes: Llamigos (2016)
+© Blender Foundation | caminandes.com
+https://studio.blender.org/projects/caminandes-3/
+https://video.blender.org/w/23f3ef79-15dc-44c5-aa45-cf92e78a4509
+https://studio.blender.org/files/public/header/project/2f/89/2f897cfe4d6092c3ce77566de98019e1.jpg
+CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+Cosmos Laundromat (2015)
+© Blender Foundation | gooseberry.blender.org
+https://studio.blender.org/projects/cosmos-laundromat/
+https://video.blender.org/w/f507dfdc-e73e-45a4-9778-d758cbe1ce96
+https://studio.blender.org/files/public/header/project/b4/02/b4026f8bc93f6dce9c66ceb5d142063b.jpg
+CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+The Daily Dweebs (2017)
+© Blender Animation Studio | dailydweebs.com
+https://studio.blender.org/projects/dailydweebs/
+https://video.blender.org/w/7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1
+https://studio.blender.org/files/public/header/project/71/13/71139b6aa0eee73518288c3a8a756a90.png
+CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0/
+
+Additional notices
+
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)
+Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron)
+
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+lucide-react
+
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+react
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+react-dom
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+scheduler
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

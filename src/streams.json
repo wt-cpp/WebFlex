@@ -1,0 +1,114 @@
+{
+  "hero": {
+    "seconds": 237,
+    "width": 1280,
+    "height": 536,
+    "src": "6c79205c-bd3a-42b5-a8a2-ce7a2a166154-536.mp4",
+    "uuid": "3eb93cab-79a2-4fd5-a636-d42e5c59ddea"
+  },
+  "wing-it": {
+    "seconds": 238,
+    "width": 1920,
+    "height": 1080,
+    "src": "9178581e-4d24-4a67-adf2-a30eadfaf32f-1080.mp4",
+    "uuid": "bd0084a5-1d26-4816-ab5e-1bad9e2fb990"
+  },
+  "singularity": {
+    "seconds": 391,
+    "width": 2578,
+    "height": 1080,
+    "src": "f91fd74e-a81f-48ec-b92b-c9504ac46e31-1080.mp4",
+    "uuid": "1ba07bbb-1456-4293-99a6-833fa450eda0"
+  },
+  "charge": {
+    "seconds": 263,
+    "width": 3840,
+    "height": 1608,
+    "src": "020223f7-9721-4288-afab-71594f8d2411-1608.mp4",
+    "uuid": "04da454b-9893-4184-98f3-248d00625efe"
+  },
+  "sprite-fright": {
+    "seconds": 630,
+    "width": 1920,
+    "height": 804,
+    "src": "a69d68a5-a0e0-4a80-9d66-49f093c97aaf-804.mp4",
+    "uuid": "a69d68a5-a0e0-4a80-9d66-49f093c97aaf"
+  },
+  "coffee-run": {
+    "seconds": 184,
+    "width": 1920,
+    "height": 804,
+    "src": "ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-804.mp4",
+    "uuid": "ff8fe61b-026f-4f07-b66b-2a790d6f6ab1"
+  },
+  "spring": {
+    "seconds": 464,
+    "width": 1920,
+    "height": 804,
+    "src": "3d95fb3d-c866-42c8-9db1-fe82f48ccb95-804.mp4",
+    "uuid": "3d95fb3d-c866-42c8-9db1-fe82f48ccb95"
+  },
+  "big-buck-bunny": {
+    "seconds": 634,
+    "width": 1920,
+    "height": 1080,
+    "src": "6402b77c-b61f-4a06-96ca-c8420a2becf4-1080.mp4",
+    "uuid": "6402b77c-b61f-4a06-96ca-c8420a2becf4"
+  },
+  "elephants-dream": {
+    "seconds": 654,
+    "width": 1280,
+    "height": 720,
+    "src": "cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-720.mp4",
+    "uuid": "cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5"
+  },
+  "tears-of-steel": {
+    "seconds": 734,
+    "width": 1920,
+    "height": 800,
+    "src": "8533ea43-4271-4a57-9694-e9d0b35e1aa1-800.mp4",
+    "uuid": "8533ea43-4271-4a57-9694-e9d0b35e1aa1"
+  },
+  "sintel": {
+    "seconds": 888,
+    "width": 1920,
+    "height": 818,
+    "src": "0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-818.mp4",
+    "uuid": "0eb052d0-fd51-43e6-aa33-ecdbf77a5d40"
+  },
+  "caminandes-2": {
+    "seconds": 146,
+    "width": 1920,
+    "height": 1080,
+    "src": "fb70d459-48d2-4db5-adba-813c84f9200a-1080.mp4",
+    "uuid": "fb70d459-48d2-4db5-adba-813c84f9200a"
+  },
+  "cosmos-laundromat": {
+    "seconds": 730,
+    "width": 1920,
+    "height": 804,
+    "src": "f507dfdc-e73e-45a4-9778-d758cbe1ce96-804.mp4",
+    "uuid": "f507dfdc-e73e-45a4-9778-d758cbe1ce96"
+  },
+  "glass-half": {
+    "seconds": 193,
+    "width": 1920,
+    "height": 1080,
+    "src": "64222c8a-c4c7-4b3b-9850-7fb2078edcf6-1080.mp4",
+    "uuid": "64222c8a-c4c7-4b3b-9850-7fb2078edcf6"
+  },
+  "caminandes-3": {
+    "seconds": 150,
+    "width": 1920,
+    "height": 1080,
+    "src": "23f3ef79-15dc-44c5-aa45-cf92e78a4509-1080.mp4",
+    "uuid": "23f3ef79-15dc-44c5-aa45-cf92e78a4509"
+  },
+  "dailydweebs": {
+    "seconds": 60,
+    "width": 1920,
+    "height": 1080,
+    "src": "7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1-1080.mp4",
+    "uuid": "7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1"
+  }
+}
