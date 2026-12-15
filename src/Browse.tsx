@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Check, ChevronLeft, ChevronRight, Info, Play, Plus, Trash2, X } from 'lucide-react'
-import { clock, featured, quality, type Film } from './catalog'
+import { ArrowUpRight, Check, ChevronLeft, ChevronRight, Info, Play, Plus, Trash2, X } from 'lucide-react'
+import { chartSources, chartWeek, clock, featured, quality, type CatalogItem, type Film, type NetflixTitle } from './catalog'
 
 export interface Watch {
   list: string[]
   progress: Record<string, number>
-  save: (film: Film) => void
-  info: (film: Film) => void
+  save: (film: CatalogItem) => void
+  info: (film: CatalogItem) => void
   play: (film: Film, restart?: boolean) => void
 }
 
@@ -36,18 +36,22 @@ function Metadata({film}: {film: Film}) {
   </div>
 }
 
-function Actions({film, watch, hero}: {film: Film, watch: Watch, hero?: boolean}) {
+function SaveButton({film, watch}: {film: CatalogItem, watch: Watch}) {
   const saved = watch.list.includes(film.id)
+  const label = saved ? 'Remove from My List' : 'Add to My List'
+  return <button className="icon list-btn" aria-label={label} title={label} onClick={() => watch.save(film)}>
+    {saved ? <Check/> : <Plus/>}
+  </button>
+}
+
+function Actions({film, watch, hero}: {film: Film, watch: Watch, hero?: boolean}) {
   const position = watch.progress[film.id]
   return <div className="actions">
     <button className="btn primary" onClick={() => watch.play(film)}>
       <Play fill="currentColor" strokeWidth={1.5}/>{position ? 'Resume' : 'Play'}
     </button>
     {hero && <button className="btn secondary" onClick={() => watch.info(film)}><Info/>More Info</button>}
-    <button className="icon list-btn" aria-label={saved ? 'Remove from My List' : 'Add to My List'}
-      title={saved ? 'Remove from My List' : 'Add to My List'} onClick={() => watch.save(film)}>
-      {saved ? <Check/> : <Plus/>}
-    </button>
+    <SaveButton film={film} watch={watch}/>
     {!hero && !!position && <button className="text-button" onClick={() => watch.play(film, true)}>Start over</button>}
   </div>
 }
@@ -73,20 +77,32 @@ export function Hero({watch}: {watch: Watch}) {
   </section>
 }
 
-export function Card({film, watch, rank}: {film: Film, watch: Watch, rank?: number}) {
+function NetflixArt({film}: {film: NetflixTitle}) {
+  const [fallback, setFallback] = useState(false)
+  return <>
+    <img src={film.art} alt="" loading="lazy" referrerPolicy="no-referrer" onError={event => { event.currentTarget.hidden = true }}/>
+    {fallback ? <span className="fallback-title">{film.title}</span> :
+      <img className="movie-logo" src={film.logo} loading="lazy" referrerPolicy="no-referrer" alt={film.title} onError={() => setFallback(true)}/>}
+    <span className="provider">Netflix <ArrowUpRight size={12}/></span>
+  </>
+}
+
+export function Card({film, watch, rank}: {film: CatalogItem, watch: Watch, rank?: number}) {
   const position = watch.progress[film.id]
   return <button className={'card' + (rank ? ' ranked' : '')} onClick={() => watch.info(film)} aria-label={film.title}>
     {rank && <span className="rank">{rank}</span>}
     <span className={'picture art-' + film.id}>
-      <img src={film.art} alt="" loading="lazy"/>
-      <Title film={film}/>
+      {'href' in film ? <NetflixArt film={film}/> : <>
+        <img src={film.art} alt="" loading="lazy"/>
+        <Title film={film}/>
+      </>}
       {watch.list.includes(film.id) && <Check className="saved" size={21} aria-label="In My List"/>}
-      {!!position && <span className="progress"><span style={{width: position / film.seconds * 100 + '%'}}/></span>}
+      {!!position && 'seconds' in film && <span className="progress"><span style={{width: position / film.seconds * 100 + '%'}}/></span>}
     </span>
   </button>
 }
 
-export function Shelf({title, movies, watch, ranked}: {title: string, movies: Film[], watch: Watch, ranked?: boolean}) {
+export function Shelf({title, movies, watch, ranked}: {title: string, movies: CatalogItem[], watch: Watch, ranked?: boolean}) {
   const row = useRef<HTMLDivElement>(null)
   const [edges, set] = useState({left:false, right:false})
   function measure() {
@@ -129,6 +145,43 @@ export function Modal({label, children, close, player}: {label: string, children
     {children}
     {!player && <button className="icon close" aria-label="Close" onClick={close}><X/></button>}
   </dialog>
+}
+
+export function NetflixDetails({film, watch}: {film: NetflixTitle, watch: Watch}) {
+  const [preview, setPreview] = useState(false)
+  const runtime = film.minutes ? Math.floor(film.minutes / 60) + 'h ' + film.minutes % 60 + 'm' : ''
+  const source = 'https://www.netflix.com/tudum/top10/' + chartSources[film.chart]
+  return <article className="details netflix-details">
+    {preview ? <iframe className="trailer" title={film.title + ' trailer'}
+      src={'https://www.youtube-nocookie.com/embed/' + film.trailer + '?autoplay=1&rel=0'}
+      allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
+      referrerPolicy="strict-origin-when-cross-origin"/> :
+      <div className="detail-art"><img src={film.art} alt="" referrerPolicy="no-referrer"
+        onError={event => {event.currentTarget.hidden = true}}/></div>}
+    <div className="detail-content">
+      <h2>{film.title}</h2>
+      <div className="meta">
+        <span>{film.year}</span><span>{film.kind}</span>
+        {runtime && <span>{runtime}</span>}<span>{film.genres.join(' · ')}</span>
+      </div>
+      <div className="actions">
+        <a className="btn primary" href={film.href} target="_blank" rel="noreferrer">Watch on Netflix <ArrowUpRight/></a>
+        {film.trailer ? <button className="btn secondary" onClick={() => setPreview(!preview)}>
+          {preview ? <><X/>Stop trailer</> : <><Play fill="currentColor"/>Trailer</>}
+        </button> : film.previews && <a className="btn secondary" href={film.href + '#lodp-trailers'} target="_blank" rel="noreferrer">Previews <ArrowUpRight/></a>}
+        <SaveButton film={film} watch={watch}/>
+      </div>
+      {preview && <a className="trailer-link" href={'https://www.youtube.com/watch?v=' + film.trailer}
+        target="_blank" rel="noreferrer">Open trailer on YouTube ↗</a>}
+      <p>{film.synopsis}</p>
+      <div className="source">
+        Full {film.kind === 'Movie' ? 'movie' : 'episodes'} on Netflix · Membership required · Availability varies by region.
+        <br/><a href={source} target="_blank" rel="noreferrer">
+          {film.rank ? 'Netflix Singapore Top 10 · ' + chartWeek : 'Netflix Most Popular · All time'}
+        </a>
+      </div>
+    </div>
+  </article>
 }
 
 export function Details({film, watch, remove, clear}: {

@@ -1,7 +1,7 @@
 dialog { border: none; padding: 0; color: white; overscroll-behavior: contain }
 dialog::backdrop { background: #000b; backdrop-filter: blur(4px) }
-.modal { background: #191919; max-height: 92dvh; max-width: 94vw; width: 710px; border-radius: 13px; animation: rise .25s ease-out; box-shadow: 0 20px 80px #000a }
-.close { position: absolute; top: 15px; right: 15px; background: #121212dd }
+.modal { background: var(--panel); max-height: 92dvh; max-width: 94vw; width: 710px; border-radius: 13px; animation: rise .25s ease-out; box-shadow: 0 20px 80px #000a }
+.close { position: absolute; top: 15px; right: 15px; background: #06152bdd }
 .detail-art { aspect-ratio: 2.25; mask-image: linear-gradient(black 50%, transparent) }
 .detail-art img { object-position: 70% }
 .detail-content { position: relative; margin-top: -55px; padding: 0 6% 6%; --button: 46px; overflow-wrap: anywhere }
@@ -9,12 +9,23 @@ dialog::backdrop { background: #000b; backdrop-filter: blur(4px) }
 .detail-content .meta { font-size: 15px }
 .detail-content .btn { font-size: 17px }
 .detail-content .actions { margin: 23px 0 }
+.netflix-details .meta, .netflix-details .actions { flex-wrap: wrap }
+.netflix-details .btn { text-decoration: none; padding-inline: 1.1em; font-size: 16px }
+.netflix-details .btn svg { width: 1.16em; height: 1.16em }
+.trailer { display: block; width: 100%; aspect-ratio: 16/9; border: none; background: black }
+.trailer + .detail-content { margin-top: 24px }
+.trailer-link { display: inline-block; margin-bottom: 18px; font-size: 14px; color: var(--aqua) }
+.modal:has(.trailer) .close { top: 5px; right: 9px }
+.netflix-details:has(.trailer)::before {
+  content: 'Official trailer'; display: flex; align-items: center; padding-left: 20px;
+  height: 50px; color: var(--aqua); font-size: 14px; font-weight: 600;
+}
 .detail-content p { line-height: 1.55; color: #eee; margin-bottom: 19px }
 .detail-content .text-button { margin-top: 18px; margin-right: 13px }
 .detail-content .actions .text-button { margin: 0 0 0 4px }
 .source, .resume { color: #bbb; font-size: 14px; line-height: 1.7 }
 .resume { display: flex; align-items: center; gap: 15px; margin-top: 18px }
-progress { height: 8px; width: 50%; accent-color: var(--red) }
+progress { height: 8px; width: 50%; accent-color: var(--aqua) }
 .confirm p { margin: 22px 0 8px }
 .confirm .text-button { margin-left: 20px }
 
@@ -29,20 +40,20 @@ progress { height: 8px; width: 50%; accent-color: var(--red) }
 .timeline, .control-row { display: flex; gap: clamp(8px, 1.45vw, 32px); align-items: center }
 .timeline { margin-bottom: 15px }
 .timeline span { font-size: clamp(12px, 1.05vw, 20px); font-variant-numeric: tabular-nums; white-space: nowrap }
-.timeline input { appearance: none; cursor: pointer; width: 100%; height: 5px; border-radius: 4px; accent-color: var(--red) }
-.timeline input::-webkit-slider-thumb { appearance: none; width: 15px; height: 15px; background: var(--red); border-radius: 50% }
+.timeline input { appearance: none; cursor: pointer; width: 100%; height: 5px; border-radius: 4px; accent-color: var(--aqua) }
+.timeline input::-webkit-slider-thumb { appearance: none; width: 15px; height: 15px; background: var(--aqua); border-radius: 50% }
 .player .icon { width: clamp(36px, 3vw, 64px); height: clamp(36px, 3vw, 64px) }
 .player .icon svg { width: 78%; height: 78% }
 .player .icon.skip b { position: absolute; font-size: clamp(10px, .88vw, 16px); line-height: 1 }
-.player .icon.center-play { width: 75px; height: 75px; background: #10101090 }
+.player .icon.center-play { width: 75px; height: 75px; background: #071632bd }
 .player .center-play svg { width: 45%; height: 45% }
-.volume { width: 110px; accent-color: white; cursor: pointer }
-.control-row select { margin-left: auto; background: #111a; font-weight: 600 }
-option { background: #121212 }
+.volume { width: 110px; accent-color: var(--aqua); cursor: pointer }
+.control-row select { margin-left: auto; background: #06152bdd; font-weight: 600 }
+option { background: var(--night) }
 .idle { cursor: none }
 .idle :is(.player-top, .controls) { opacity: 0; pointer-events: none }
 .player-error { position: relative; max-width: 500px; padding: 26px; text-align: center }
 .player-error p { margin: 16px 0 26px; line-height: 1.55 }
 .player-error a { margin-left: 20px }
-.spinner { width: 60px; height: 60px; border: 5px solid #ffffff30; border-top-color: var(--red); border-radius: 100%; animation: spin .85s linear infinite; pointer-events: none }
+.spinner { width: 60px; height: 60px; border: 5px solid #2269fa6b; border-top-color: var(--aqua); border-radius: 100%; animation: spin .85s linear infinite; pointer-events: none }
 @keyframes spin { to { transform: rotate(1turn) } }

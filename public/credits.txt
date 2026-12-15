@@ -1,6 +1,21 @@
 WEBFLEX
 Film and artwork credits
 
+Netflix listings
+
+Title links, charts and remote artwork come from Netflix. Trailers are
+embedded from their publishers on YouTube. Rights in these works remain
+with their respective owners. Full Netflix titles play on Netflix.
+
+https://www.netflix.com/tudum/top10/singapore
+https://www.netflix.com/tudum/top10/singapore/tv
+https://www.netflix.com/tudum/top10/most-popular
+https://www.netflix.com/tudum/top10/most-popular/tv
+https://www.netflix.com/tudum/top10/most-popular/films-non-english
+https://www.netflix.com/tudum/top10/most-popular/tv-non-english
+
+Blender open films
+
 Films stream unchanged from Blender’s public video host. Cover images are
 Blender Studio project headers, except for Charge (a frame at 01:21).
 WebFlex resizes, converts and crops artwork for display and overlays its own

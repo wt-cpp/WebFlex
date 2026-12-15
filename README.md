@@ -1,6 +1,14 @@
 # WebFlex
 
-WebFlex is a Netflix-inspired video library built with React, TypeScript and Vite. Browse 16 [Blender open movies](https://studio.blender.org/films/), filter by genre, search by title or year, and pick up where you left off. Trending and Top 10 are curated selections.
+WebFlex is a Netflix-inspired video library built with React, TypeScript and Vite. Play 16 [Blender open movies](https://studio.blender.org/films/), browse 30 additional movies and 21 TV shows on Netflix, or bring your own videos. Search by title, genre or year and save titles to My List.
+
+## Discover movies and TV shows
+
+**Trending Now** mixes the [Singapore movie chart](https://www.netflix.com/tudum/top10/singapore) and [TV chart](https://www.netflix.com/tudum/top10/singapore/tv) for 30 November through 6 December 2026. The global rows draw on Netflix’s [most popular movies](https://www.netflix.com/tudum/top10/most-popular) and [shows](https://www.netflix.com/tudum/top10/most-popular/tv) across English and non-English lists. The [catalog](src/discover.json) is a dated snapshot with repeat seasons grouped by series.
+
+Select **Trailer** to load an official YouTube embed where available. **Watch on Netflix** opens the title on Netflix, which requires a membership and controls regional access and playback quality. Netflix artwork loads from Netflix’s image CDN. YouTube loads only when you request a trailer.
+
+Choose **Movies → WebFlex** in the source filter for full films that play inside the app. Continue Watching tracks these and your local files. WebFlex has no access to your Netflix viewing history.
 
 ## Run locally
 
@@ -44,10 +52,10 @@ npm run build
 npm test
 ```
 
-Run `npm test -- tests/browser.spec.ts` for just the local tests. These cover navigation, the watchlist, responsive layout and a SHA-256 comparison after reloading an imported file. The remaining tests use live media and check playback, seeking, resolution, fullscreen and resume. Remote availability and network speed can affect those tests.
+Run `npm test -- tests/browser.spec.ts` for the interface tests. These cover navigation, filters, trailer controls, the watchlist, responsive layout and a SHA-256 comparison after reloading an imported file. The remaining tests use live media and check playback, seeking, resolution, fullscreen and resume. Remote availability and network speed can affect those tests.
 
 ## Credits
 
-See [credits and licenses](public/credits.txt) for film, artwork, font and software credits. Each movie’s details include links to its project and license. No film files or personal videos are distributed in this repository.
+See [credits and licenses](public/credits.txt) for film, artwork, font and software credits. Each open movie’s details include links to its project and license. No film files or personal videos are distributed in this repository.
 
 WebFlex is an independent project with no affiliation with Netflix or Blender Studio.

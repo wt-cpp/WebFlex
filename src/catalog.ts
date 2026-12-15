@@ -1,4 +1,5 @@
 import streams from './streams.json' with { type: 'json' }
+import charts from './discover.json' with { type: 'json' }
 
 export interface Film {
   id: string
@@ -66,8 +67,29 @@ export const films = [
 
 export const featured = films.filter(f => ['charge', 'spring', 'sintel', 'sprite-fright', 'singularity'].includes(f.id))
 export const releases = [...films].sort((a, b) => b.year! - a.year!)
-export const trending = films.slice(1, 11)
-export const topTen = [0, 6, 7, 2, 8, 1, 3, 4, 11, 5].map(i => films[i])
+// External titles have no video source and cannot be passed to the local player.
+export type NetflixTitle = typeof charts[number]
+export type CatalogItem = Film | NetflixTitle
+export const movies = charts.filter(f => f.kind === 'Movie')
+export const shows = charts.filter(f => f.kind === 'TV Show')
+export const sgMovies = movies.filter(f => f.chart === 'sg-films')
+export const sgShows = shows.filter(f => f.chart === 'sg-tv')
+export const popularMovies = movies.filter(f => !f.rank)
+export const popularShows = shows.filter(f => !f.rank)
+export const trending = sgMovies.flatMap((movie, i) => sgShows[i] ? [movie, sgShows[i]] : [movie])
+export const chartWeek = '30 Nov – 6 Dec 2026'
+export const chartSources: Record<string, string> = {
+  'sg-films': 'singapore',
+  'sg-tv': 'singapore/tv',
+  'en-films': 'most-popular',
+  'en-tv': 'most-popular/tv',
+  'world-films': 'most-popular/films-non-english',
+  'world-tv': 'most-popular/tv-non-english',
+}
+
+export function searchable(value: string) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
+}
 
 export function clock(seconds: number) {
   if (!Number.isFinite(seconds)) return '0:00'

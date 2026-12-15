@@ -1,0 +1,866 @@
+[
+  {
+    "id": "netflix-82647423",
+    "kind": "Movie",
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "minutes": 145,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "synopsis": "Peter Parker protects a city that has forgotten his name. His latest enemy can reach straight into people’s minds.",
+    "chart": "sg-films",
+    "rank": 1,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZU35bLPxjM_FXqnX-QyLiT6BO-aoB-LuNAgviM99wDtxjeBCy1MDuWKclIoR-zo4SeIjg_mNsQr9yxg3FqiMK5jFaVpvZLL24KT.jpg?r=1f2",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABaawut1CNZpJbOwEgkb-ecO3vS9HxgxPEjU0Kxo2hlL6KwHoLaSafnmrIMUhrMeHWUN1FtDwGZMvUAd-TblaerFUdjqMWSOTmU1J7oxjeM8.png?r=997",
+    "href": "https://www.netflix.com/sg/title/82647423",
+    "trailer": "62bIsvRcPv0"
+  },
+  {
+    "id": "netflix-82685003",
+    "kind": "Movie",
+    "title": "Scene",
+    "year": 2026,
+    "minutes": 148,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "A detective on the verge of leaving the force gets one last chance to solve the case that has haunted his career.",
+    "chart": "sg-films",
+    "rank": 2,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWlS96XEVoHVAIdTnA29TW1gBOMzHZjIH6pJbicI4UXT4fD2F6FVK9AAV0WSvLsK7gbgY7IFXKG0otbd8B-XHjeISK4DrByxtlya.jpg?r=1ff",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbRJxsbOfojVKClvcmqaqj71an00ZGPEId_2msmeURsieHYZz-bTBTdUXfqDB_Xi8SCH46Bya5ieIT_l3cVjWOyTWLhLay-79hAh-EzDr-0.png?r=d46",
+    "href": "https://www.netflix.com/sg/title/82685003",
+    "previews": false
+  },
+  {
+    "id": "netflix-81212809",
+    "kind": "Movie",
+    "title": "Steps",
+    "year": 2026,
+    "minutes": 107,
+    "genres": [
+      "Family",
+      "Comedy"
+    ],
+    "synopsis": "Cinderella’s stepsister gets her hands on a magic wand. Suddenly the whole kingdom needs a different happy ending.",
+    "chart": "sg-films",
+    "rank": 3,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABT5Zc_06mUcnP8AeY6yWc5UJlY775OyjuDiVed-syLUMLFBmG954iBkv_5w_msWhvr3ECPURSj18ByEkDPoR6yc60IEqqKfMMFF5.jpg?r=e6c",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABZ4eEj7jiRl5mvRHIgKFrdwB7RaPghfX0nlRB4gw6QnAq1W23qEN37zDgSxs3qSRJ7CgylixrM7XjO-9MtIZydu0iSeYaK6EGe_mdwTn8vY.png?r=c5e",
+    "href": "https://www.netflix.com/sg/title/81212809",
+    "trailer": "tNV4i3BqUGY"
+  },
+  {
+    "id": "netflix-83074116",
+    "kind": "Movie",
+    "title": "Drishyam: The Conclusion",
+    "year": 2026,
+    "minutes": 147,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "A new clue puts the police back on Vijay’s trail and drags his family into a dangerous game of bluff.",
+    "chart": "sg-films",
+    "rank": 4,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaM9GDgR1yvZaIqETqm6VIrEwnUimKtSkb3Nvu6ZjCuYSbsyFvol7B5QARuNyX2NwuH1l2lWszXRnGnY7w5Pt1kv9jqmhktCe6Ll.jpg?r=29d",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABey8ESB5xNxNQq4zfl7BEasgYy84rIM_nQI8VBAXjUgpVW6tLqM4ddjBATLiQC7lYCP58gEeMMqPpKDq9_Whf2jFzHDisucrqJdTefY1MRc.png?r=94c",
+    "href": "https://www.netflix.com/sg/title/83074116",
+    "trailer": "44cAEZ0s_ac"
+  },
+  {
+    "id": "netflix-81901411",
+    "kind": "Movie",
+    "title": "In a Holidaze",
+    "year": 2026,
+    "minutes": 107,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "synopsis": "Mae keeps waking up on the same Christmas vacation. Maybe this time she’ll tell her oldest crush how she feels.",
+    "chart": "sg-films",
+    "rank": 5,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABauBTQ8-T3IviZhwXBClYLyIQwByO-JR07iLqOvFmnuYuwYM4phabEPNWJg4f3wKvcTUly_hUB8zUeCQWwlHdZUaArzbJ6ce7MBk.jpg?r=9a8",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABSYse7PA8uV7LdIf8aTEJQv1auIMK2b4JRehW2R4YzWr9-33-RlVSSTGq_jZEy_En424wjLfML6zEprRO5WdfK8WOZXRQk8nS_TY1CYtlDQ.png?r=f55",
+    "href": "https://www.netflix.com/sg/title/81901411",
+    "trailer": "5f1H5Rk9l4o"
+  },
+  {
+    "id": "netflix-82019017",
+    "kind": "Movie",
+    "title": "Drop",
+    "year": 2025,
+    "minutes": 96,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "synopsis": "A first date turns into a nightmare when someone in the restaurant starts sending threats to a mother’s phone.",
+    "chart": "sg-films",
+    "rank": 6,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbJAhUU3cKkp4Ua-4aiN84ZLpUGW8w_bEmN1ZxN6l1vAkF68aqi0ZsaLLpljHNrCtyXxZRXlUK5zxuORl7f0pP78jkg5-ZmbQWp_.jpg?r=c00",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABc-zEA5B6kOS5wG8uggI1XiGeC_1Q4zqb9vmzSaYUNdB7gz8CC1AzvKyQsRw-BljglWx9Oh3pdEEInUmDHP3bCvym6wzUJbrqjZ9rj4TQKY.png?r=2cd",
+    "href": "https://www.netflix.com/sg/title/82019017",
+    "trailer": "bs_nFwh5eJw"
+  },
+  {
+    "id": "netflix-81661161",
+    "kind": "Movie",
+    "title": "The Mosquito Bowl",
+    "year": 2026,
+    "minutes": 129,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "synopsis": "Four young athletes trade college football for the Pacific during World War II. One last game brings the men together.",
+    "chart": "sg-films",
+    "rank": 7,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUhYNuyNFN9YZKbKmNJlrV9Gh82JMJQFjWL-wChrSLo4CetCplqyZt1GiFMaS2iYo83ZtYrSiPTtPhbxuVAI_NN1T_2aLlRL6kJU.jpg?r=7c9",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABRwOyrB4j_MidJxR8BdpoHJPVNb0X-BnK8Re0OxjE0YyApY5s1MUEXKiys3TaKqVLA8dtjNfQdX4woYI9GPlpkYki9yc15a9_AhBssKxrIU.png?r=470",
+    "href": "https://www.netflix.com/sg/title/81661161",
+    "trailer": "CPFkLjHfKoc"
+  },
+  {
+    "id": "netflix-81198984",
+    "kind": "Movie",
+    "title": "Snake Eyes: G.I. Joe Origins",
+    "year": 2021,
+    "minutes": 122,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "synopsis": "A stranger welcomed into a powerful clan must choose between the people who trained him and his chance at revenge.",
+    "chart": "sg-films",
+    "rank": 8,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbWqxLNOcqLhosoSzK_hQIns29NDeOP7lc0Jx1ptXlkD5vQZt_astAyuug-ZmcvW9d0xZnDLR1uUMRmxvMY9oZ3MUlxn84MM1cta.jpg?r=b1a",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABcJP0b0Uq-Mg2sfXfftAZZyK8W1AfX5FUAo6c6fOdPxD_AXoTWN73cTIJSqyQSAGxkOcrGZCknaKB_dHRnrPeX-Yft0YDNMrxoahb2pvDCc.png?r=042",
+    "href": "https://www.netflix.com/sg/title/81198984",
+    "trailer": "RYBF8iLoqDA"
+  },
+  {
+    "id": "netflix-83072510",
+    "kind": "Movie",
+    "title": "Ādarsha Kutumbam House No: 47-AK47",
+    "year": 2026,
+    "minutes": 146,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "A lottery prize puts a family in the headlines and a gang on their doorstep. The police have a plan of their own.",
+    "chart": "sg-films",
+    "rank": 9,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdegyBr5oOqmG8xCdZMCBCQEKuT88W0kle69qRnrZSVZHa3iYEnAgAe2REisadiqEUdx-92RaEcb-jOhgfQ1q3JGmvCCm6c7DlpJ.jpg?r=4b5",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABRksSZZYM7UFXiPum850iEKZ_8Moh-KXia19i-8MPTwfeRAheAafJ8SwtUrB2kYy7_VYoExPgvFiXGhXSFRQfTNMyKJgi2_oXjiCJp2aTt8.png?r=8d7",
+    "href": "https://www.netflix.com/sg/title/83072510",
+    "previews": false
+  },
+  {
+    "id": "netflix-83201895",
+    "kind": "Movie",
+    "title": "Dance of the Damned",
+    "year": 2026,
+    "minutes": 101,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "synopsis": "A street performer’s search for vengeance turns a carnival into the stage for an old curse.",
+    "chart": "sg-films",
+    "rank": 10,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQkWhYt03G0CUCXr1mT14W1mb0QaU0C4xMoxA0NSNrUocd-OSSDnpauyOuKv6GMXk1A8rj-Uem81d7Tbtv1fDz4ZfHntSU0h9CwK.jpg?r=7f5",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbiOnuvI4YPpoSVkeTmBR3zoVz6_phrdwuyKFGHlTpEx_9KJ_ZHNovJFePFL_lolswxNQInO-O7ZbzBCR_cVrOzH_8AKP6c-DVLImDAwWuY.png?r=c7e",
+    "href": "https://www.netflix.com/sg/title/83201895",
+    "previews": false
+  },
+  {
+    "id": "netflix-81696435",
+    "kind": "TV Show",
+    "title": "Trinity",
+    "year": 2026,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "A naval officer follows a trail of secrets into the highest levels of government, where a powerful ally may be hiding the truth.",
+    "chart": "sg-tv",
+    "rank": 1,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABU__xgJ7wyttElgRoxcqW7OQzIUzk0t56URe1rbpaG6VAV8EbUhcPJWDNP9kycbF9xyscE_oycgRmbUG-Wiq4VJYIcW0HGOjrOdW.jpg?r=8a0",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABQ0yhGX-r8ixPQjC9tOTZ9Nk2HLK9d0I3GBmTCacTN_vULBChyTIBfvUtlaY7N15A1-TykxEKxWefJddN--ReePUnhnsYXGTmOsXy8KaLIE.png?r=bab",
+    "href": "https://www.netflix.com/sg/title/81696435",
+    "trailer": "oMeVvhr7GZw"
+  },
+  {
+    "id": "netflix-82723081",
+    "kind": "TV Show",
+    "title": "Salish's 12 Games of Christmas",
+    "year": 2026,
+    "genres": [
+      "Family",
+      "Reality"
+    ],
+    "synopsis": "Salish and her friends face a dozen holiday challenges. One player has a very different plan for the prizes.",
+    "chart": "sg-tv",
+    "rank": 2,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW2MOWfT_Vix5is2_fc4uuxxBIvkxmd0R64c27BzOJjv7ZY3uu6_6lYWbl9UTyrWO13EeiLw66IYQPJATG7h6OeOT897p_1VGI55.jpg?r=4cd",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABeq9d83c0I2cHFSLZytOCfRWtczrkOaTaJpNHPJAuEGvYNFiaT9TJ4qWLuCKJH4phxO20iJUBa4gyr9Mrg6D1i-J2n_TsD-866ZF2WsmJ-I.png?r=770",
+    "href": "https://www.netflix.com/sg/title/82723081",
+    "trailer": "ylYSnvZEH0Y"
+  },
+  {
+    "id": "netflix-82682433",
+    "kind": "TV Show",
+    "title": "100 Days of Deception",
+    "year": 2026,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "A gifted thief takes on a risky undercover assignment in colonial Korea. Then she meets the son of the man she must deceive.",
+    "chart": "sg-tv",
+    "rank": 3,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQXJNYlq_mLFxeBUJJWBHIaduF1i_oBF_o49wPGbaQpmpfMWww2EPgqwrmny6z-FY0qV-nUh7aSzjMMd0bBnWJ1K966tsgm3L4zD.jpg?r=b76",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABWAQ_a5d00vmaPlusDLfnJSQUvJnvjOmPZbpxV_KEwHDgX74Dw91vty5FzccYAhUGoiEmdRsUUawkxApGRLHCM8VBKeSTQiQm-9RcEAbXrM.png?r=f54",
+    "href": "https://www.netflix.com/sg/title/82682433",
+    "trailer": "P0ElxnFyfXY"
+  },
+  {
+    "id": "netflix-81941626",
+    "kind": "TV Show",
+    "title": "The Blue Road",
+    "year": 2026,
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "synopsis": "A string of killings links two investigators across a border. Each new message brings the case closer to home.",
+    "chart": "sg-tv",
+    "rank": 4,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRoRQJ9PHUFRisNZv8RxsAyjvYeVONHw5oRSFZ2dQlSS9rZLszg5fXwToCOAoT421FU2X9EiEo6PRFtMKj7FpzVOr0JH4e_oDpeA.jpg?r=f71",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABXWD1G-QaQ1VKHCc3skXErNG0HA0GeUOi3Sm0M94hRofDCC8k6tSQAzWgnRe5HdhHVKQ6RALoTtiW3jP4WdOyXsCAOrjLYBpkgjaO9S04UI.png?r=41c",
+    "href": "https://www.netflix.com/sg/title/81941626",
+    "previews": true
+  },
+  {
+    "id": "netflix-81991076",
+    "kind": "TV Show",
+    "title": "Fool Night",
+    "year": 2026,
+    "genres": [
+      "Anime",
+      "Sci-Fi"
+    ],
+    "synopsis": "With the sun gone, humanity depends on people willing to become plants. A volunteer discovers the cost of keeping the world alive.",
+    "chart": "sg-tv",
+    "rank": 5,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYE3ljcSfRllv3cVZUSZ2LKA9akl9nskwa-9ZtbCeUDxFkNf9a7hbiKkQdRq83T5Ek9HHW0tXPQkt-EiXc8anT7vmBamt6ywSZ_A.jpg?r=ec8",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABao8Q3YzFcUizmu6wxg98IeV0s8-nkQTclh9RKeP5CLFqlUb2UQ68jniBbZfyCo9GhxiU18d-SbF_DlFGWspTw5JEkihnLnePegLZtUbofU.png?r=ad3",
+    "href": "https://www.netflix.com/sg/title/81991076",
+    "trailer": "2Qg_AfPF2sM"
+  },
+  {
+    "id": "netflix-81446288",
+    "kind": "TV Show",
+    "title": "From",
+    "year": 2022,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "synopsis": "Every road leads back to the same small town. The people trapped there know to get indoors before nightfall.",
+    "chart": "sg-tv",
+    "rank": 6,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABabTLrFj8LGGUrAsLjxIVVGSnBPCWaCEQgiljrBAUOsxLAP3XNg7bo5jFTYzhMUh0Ush84AGNQEFg6Y06O8zNne-qnkLTr2XhO3B.jpg?r=fad",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABfhwbXMrY7g4riF6m30zWlKtYAydSPSlNhiCpyZiZbsAMCffuzereeZDRJ_JWPwMnQklE-7NnW7KkAkRm3tgJI7ia9JeJs4cB4zP3VZOV_Y.png?r=5c8",
+    "href": "https://www.netflix.com/sg/title/81446288",
+    "previews": false
+  },
+  {
+    "id": "netflix-81737965",
+    "kind": "TV Show",
+    "title": "Pride and Prejudice",
+    "year": 2026,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "Elizabeth Bennet thinks she has Mr. Darcy figured out. A succession of family scandals gives her reason to look again.",
+    "chart": "sg-tv",
+    "rank": 7,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXhUg6jihI1gsa0_jhn6sG5Nk41ZwJU7ZGtODlbMTK0cnNBxz8empfvYv9rF-pYxYG6ODobCqLMHWws4rd-afbSqeBhfre_y3IGv.jpg?r=68c",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABdnCivKJJAXBdXquc7yAyoyYOzzRwDC4x5qBals7n9Lt7UZ_W7d4aSYzCl_kL3diDzCUKHpQT6Olj5UAmdzSjUAqiWVZ1RpqgfkvZ7cZiQc.png?r=32e",
+    "href": "https://www.netflix.com/sg/title/81737965",
+    "trailer": "KuRYRhP6kag"
+  },
+  {
+    "id": "netflix-82682379",
+    "kind": "TV Show",
+    "title": "Doctor X: Mafia in White",
+    "year": 2026,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "synopsis": "An extraordinary surgeon takes the cases everyone else turns down and challenges the people who run the hospital.",
+    "chart": "sg-tv",
+    "rank": 8,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQqDhGMtNM4TuI4BjjVJxb8HDg8mvXRgOsXljPWXbnWCQnFKqYNsMvLAslS_3NzjwZu0lHw1y0LaHjn61dWUMWM7sbWXU4LwQz0m.jpg?r=1b4",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABXmwiCYI3Ouk4W9ypO4HOhBoWY3R5WixhH1HaVfC5LmhbsM_zAESN0JioVvtMYh8cxudMPz_WIEEa-bSuCHv2tHpxKjXhkJE9QObuj8XStw.png?r=b66",
+    "href": "https://www.netflix.com/sg/title/82682379",
+    "trailer": "v6KNnhkLnnY"
+  },
+  {
+    "id": "netflix-81958050",
+    "kind": "TV Show",
+    "title": "World War II: Behind Enemy Lines",
+    "year": 2026,
+    "genres": [
+      "Documentary",
+      "History"
+    ],
+    "synopsis": "Restored film and eyewitness accounts follow an American unit across Europe in the closing months of World War II.",
+    "chart": "sg-tv",
+    "rank": 10,
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfDeiUGLMv2pKuhJeS-On2O7_hk4nb_g74LX_sClJN486RdUWaSLWbnTFRPiKaRSZq5_4Z5dglz3DgNgpYxucptNUWd90ihcQbOu.jpg?r=048",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABWr9Mrk5nQXPMu8OgO1rHmRxY1J4E2gFz9QXDJvSbGjFom-W4NgFiWZBn4ZlnaWeh1ORkiyAXJnYTQnHbU-av9LpGPDfEsPiALV_p7nCsZo.png?r=6bf",
+    "href": "https://www.netflix.com/sg/title/81958050",
+    "trailer": "7eqt8zY3D0Y"
+  },
+  {
+    "id": "netflix-81498621",
+    "kind": "Movie",
+    "title": "KPop Demon Hunters",
+    "year": 2025,
+    "minutes": 100,
+    "genres": [
+      "Family",
+      "Fantasy"
+    ],
+    "synopsis": "Three pop idols lead a double life defending their audience from demons. Their latest rivals are climbing the charts.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeKUv0SD_U6cZTjamXsfkdCqOJ5I0Tm0gQBHIxXe1zerjb5vqEHrSnwGaOyCGobgkUr_rk4zwadhQc8EXar20dGutosyCJmpMcOE.jpg?r=983",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABVssJ4uPeFxJ2mg_63G0n4QUAmilw0O3L0hGEs6_ewGZq-03qAuzdHwvmU_9VH-QhwFW7TPXzLvcSElEk1GOoTeikZCLigZ0ZiagmdOSviY.png?r=77d",
+    "href": "https://www.netflix.com/sg/title/81498621",
+    "trailer": "AzCAwdp1uIQ"
+  },
+  {
+    "id": "netflix-81161626",
+    "kind": "Movie",
+    "title": "Red Notice",
+    "year": 2021,
+    "minutes": 118,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "synopsis": "A stolen treasure brings an FBI profiler and an art thief together in a reluctant race against a master of deception.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcTjLPcpQ64KXwtzYPxMlSUvuAaY9CRVtEu6PePgx03LR166kPa7Ftgmgn-NnKzKdazDrlGDK6FppBdX2KjBaVgeuFmAs0D4JovH.jpg?r=afe",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABb_jmUHqHhhG29wwd-7MZqymYvY9xkMZagugXf9D_ooYTkfQ94xLH1azujmvpE3aufpn_cz5Vka-MhjcNGPPvaDeaiY4lr9VM6cYvElTDag.png?r=4db",
+    "href": "https://www.netflix.com/sg/title/81161626",
+    "trailer": "Pj0wz7zu3Ms"
+  },
+  {
+    "id": "netflix-81476963",
+    "kind": "Movie",
+    "title": "Carry-On",
+    "year": 2024,
+    "minutes": 120,
+    "genres": [
+      "Thriller",
+      "Action"
+    ],
+    "synopsis": "On Christmas Eve, an airport employee gets a call that puts everyone on a crowded flight in danger.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQP_EO3UpNJN7cegE76sUggZTgdPSku0kareoeJFGS-GFDe5vrWSsdYOXzTKiqYYN24lahPuQ3aIZrXv2ALDuB2mLBKMIKBnHzmw.jpg?r=8e4",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABft1b72NoZpRC2IBmS294vNLAy5ryYMf8bdwuMSp0xoj7TQXy2SvHcBiWcJbp532Xf9uS8s5EweVOEJn7k-qnEPqLrLEGW_dOguw1KVkoR0.png?r=507",
+    "href": "https://www.netflix.com/sg/title/81476963",
+    "trailer": "KS0XacjMmOc"
+  },
+  {
+    "id": "netflix-81252357",
+    "kind": "Movie",
+    "title": "Don't Look Up",
+    "year": 2021,
+    "minutes": 143,
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "synopsis": "Two scientists discover a comet on a collision course with Earth. Getting anyone to pay attention proves much harder.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABf_K1B0XMBH1HmwsDha4PtLICYWwW5Ex-BQrJ4FBmDvCoYu8zOAueEsCyRakQN8r6_VMQ7JSSH2S6H5cuAuVRLkrKXAWS0GpGizS.jpg?r=7c6",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABYnIfoVBD7ZD7gwsqXxjTULcEfkyBX3vFauXl5lgL8eo4gQLiy8xjUP2f9nKpzhlEjsm3GROkz6fK2d4_m86kTsZSp6Nxaf-z1WIc9mXnRs.png?r=1a5",
+    "href": "https://www.netflix.com/sg/title/81252357",
+    "trailer": "q9923t78CNY"
+  },
+  {
+    "id": "netflix-81309354",
+    "kind": "Movie",
+    "title": "The Adam Project",
+    "year": 2022,
+    "minutes": 107,
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "synopsis": "A pilot lands in the wrong year and finds an unlikely partner to help fix the future — his younger self.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYSa-r7gheYYMUPpVDYd2y4_WaqLwJkTiOWh1wufBuCGR1AFmSAkbEfliVAx4bNOezoxa73xk2lKkw_4xJcmJY1Ai8esvRMdGgdz.jpg?r=909",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABWAROc9w1ZMs7lsAMUeyrnQXN9pD3D4abwgFslz437XaUNKZSzWi7yJhw64J4vv8PBzsqarRRikQR7Nx16lrgnyRKx_eTY7DPxJTWOm-Ig4.png?r=e03",
+    "href": "https://www.netflix.com/sg/title/81309354",
+    "trailer": "IE8HIsIrq4o"
+  },
+  {
+    "id": "netflix-80196789",
+    "kind": "Movie",
+    "title": "Bird Box",
+    "year": 2018,
+    "minutes": 124,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "synopsis": "A mother leads two children down a dangerous river. To survive the journey, all three must keep their eyes covered.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYkGg2IP_8p82tXX8upcKbHUiHR9iPD7Vmz3QrihKsTT79SjMu09O_L2gr7FB-IZC_mNiILqGVFJmnb0N-j-B13jCbQs2yNW0v4F.jpg?r=7b2",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABUH6X2qOKRZ0zzkfFy7-iJlbqm9W6iahoWFjSU1J7SwrfSulDQcGIaIORbXWcThdR-VdU-rarRA4a8_Uhrz50Op1wEGqmgaopnXPQ_cJ_gM.png?r=cf0",
+    "href": "https://www.netflix.com/sg/title/80196789",
+    "trailer": "o2AsIXSh2xo"
+  },
+  {
+    "id": "netflix-81307099",
+    "kind": "Movie",
+    "title": "Back in Action",
+    "year": 2025,
+    "minutes": 114,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "synopsis": "Two parents who traded espionage for school runs find their old careers catching up with the whole family.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY5hL3cy40HaQO0mC7AJv0g8MFi9bURymf9du7G1Iv3kN5xW_N_T0sBVicqWYVYUnGAWgPVL1DIOBoezMlhYpTxIqUXKyOc5LdVd.jpg?r=39e",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABemBbriG1NSCOJ10YjPmJ452KqslpV3zzUxsGRJLCRrH7CLHojU4TS9Qnw07vTYYEORTsA8FEwXD7Ke0x4hO0IT86ne1W5JGz05thGX0_Lo.png?r=cec",
+    "href": "https://www.netflix.com/sg/title/81307099",
+    "trailer": "MV2nYw6gL_w"
+  },
+  {
+    "id": "netflix-81749852",
+    "kind": "Movie",
+    "title": "Swapped",
+    "year": 2026,
+    "minutes": 102,
+    "genres": [
+      "Family",
+      "Adventure"
+    ],
+    "synopsis": "Two natural rivals wake up in each other’s bodies and have to learn the rules of life on the other side of the food chain.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY93n8wGBJUM7lzbRYKQ2FsUMK6ewam_L0hbjhhX2Qp4ntkC1LkYUVSvV6Ua_LAKjq_QMbARoNHS4THyiGOnSzZHhx8t_vZj2A9N.jpg?r=f82",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABUC7nSb45bOIsSu95y2f9juhM5j5vpDENIU6LR9Pa30fXAeckhNaW5eYlLkdW-lOAJPifSCyjFG5Z5kQM1v40yGiAB8ILCSCd8pLUKVP1zw.png?r=b20",
+    "href": "https://www.netflix.com/sg/title/81749852",
+    "trailer": "glgmAwRDP8s"
+  },
+  {
+    "id": "netflix-81314956",
+    "kind": "Movie",
+    "title": "Leave the World Behind",
+    "year": 2023,
+    "minutes": 142,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "Two strangers arrive at a vacation house just as the outside world falls silent. Neither family knows whom to trust.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcl5-dF5UjI7wx0Djj51vYJZHcUEqRPSAEWNEUKhw7BOIRhwCgL-5lbK8vrpCXVKetfKMq5s7TzC_HPQVmtgqVg9uZUyGcQB1tBp.jpg?r=3e0",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABQWE88f4yVuZ5fAP313kof9SMA7e6UMd3Yoh-zdzrs9fZG3JAS2Q8STKDEjKcxf_T2xEMRWAjZm8pgig5XdEu8tzWEJT8xvUsfjsOcmZtT8.png?r=1d7",
+    "href": "https://www.netflix.com/sg/title/81314956",
+    "trailer": "cMVBi_e8o-Y"
+  },
+  {
+    "id": "netflix-81768525",
+    "kind": "Movie",
+    "title": "War Machine",
+    "year": 2026,
+    "minutes": 109,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "synopsis": "A training exercise becomes a fight for survival when a strange machine starts hunting the recruits.",
+    "chart": "en-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXmx9SsD93PrYjxKCHw8C-XTWw1PTZ881B-CM6kD55yKQ2GNP5Wj2Ef0e4mYUJT-rFFx09zD7hEBasUbpsq3BA_IHQ05Nd3glms7.jpg?r=211",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABXbF18kXE_rkVxCY2jjLNAsnPtg6EjTiSAC_PHev1kimPEb89XUVDMPh69h2Y-fI4iAfy2HYxn_WsHEzneEcKP0Us2LGvHOu-lHKLebh11E.png?r=96d",
+    "href": "https://www.netflix.com/sg/title/81768525",
+    "trailer": "AFuE1LRxm80"
+  },
+  {
+    "id": "netflix-81231974",
+    "kind": "TV Show",
+    "title": "Wednesday",
+    "year": 2022,
+    "genres": [
+      "Mystery",
+      "Fantasy"
+    ],
+    "synopsis": "At Nevermore Academy, Wednesday Addams puts her new psychic abilities to work on a string of local killings.",
+    "chart": "en-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWu3yLC_h4YnQ2jlZhvhKuYdGi8rl6YJHeforrlpsq_3gs4wWR4ZLmvBoE2ASNm05DYZ3fnXeiyb5nZwotSgxDhNwumquixbOxdF.jpg?r=570",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbkl8OgVLRmkN5zy2MID0tQhMqr8k8JSlfdtWZtVgVs_pRhEZ127XawYm1kBKhPXEgbhPNfi8X_PQofu7ProVO_5AO9y78nn8Z6GyV7Lopw.png?r=166",
+    "href": "https://www.netflix.com/sg/title/81231974",
+    "trailer": "03u4xyj0TH4"
+  },
+  {
+    "id": "netflix-81756069",
+    "kind": "TV Show",
+    "title": "Adolescence",
+    "year": 2025,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "synopsis": "A teenager’s arrest for a classmate’s murder forces his parents to confront how little they know about their son.",
+    "chart": "en-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWZHB3sXiJecf3V_R5D5vsFSH4C2iK0CzlVU2HyNE-NsNXn1h_l3MLEIDGuhn08nQENHwkaG_eNtrpjC0Fu4bC5-yHLHpEHDGbyO.jpg?r=0c4",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABYOuBe8roO7mEqriYdLMdTJlh_5KC3L6kTbr0tb0E7deufJEoI9mphVvGBODP2nGoW8tX6q3_SIDCtYmQMSApRcJZSQE4jJ7A0wqF7EhrWI.png?r=b66",
+    "href": "https://www.netflix.com/sg/title/81756069",
+    "trailer": "Wk5OxqtpBR4"
+  },
+  {
+    "id": "netflix-80057281",
+    "kind": "TV Show",
+    "title": "Stranger Things",
+    "year": 2016,
+    "genres": [
+      "Sci-Fi",
+      "Mystery"
+    ],
+    "synopsis": "A boy disappears in Hawkins, Indiana. His friends find a girl with extraordinary powers and a doorway to another world.",
+    "chart": "en-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaNeUcpwO2JirpMHb6WJugLqDAgzWFGjr-Zyvd3ppzo3trrc2wE5U_zBVhJI89FlxVg5ZPGPeUY8mXAipDMZ1Va1fzGLZ7BEzwda.jpg?r=b45",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABVDUNblzBL7xV2XOYSeZp1U-xHOdPfGtyPA9BdrCEdicgYy9OlYXu_CKsmVOfoapM0q0uGMeknTRVNQ_8Ui7mF-9UJippCYOl9E3RnUALLY.png?r=931",
+    "href": "https://www.netflix.com/sg/title/80057281",
+    "trailer": "mVsJXiI60a0"
+  },
+  {
+    "id": "netflix-81509368",
+    "kind": "TV Show",
+    "title": "I Will Find You",
+    "year": 2026,
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "synopsis": "A photograph gives a father serving time for his son’s death a reason to believe the boy is still out there.",
+    "chart": "en-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUxBpw7pn1tqK7C9pe7eQgswjy1hcf726pNaNXGKyEkiyqk_Jhe00ekBi0Beqy_NPe_Zbs0IYTFZteHr9pXThgIlOW8nLDSYuoZv.jpg?r=e31",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABSwXUqk2v_0UC6EDfyAheXUNpTnaHKJdaazZu3wLzVJB37fu95B7N4v6FPXwTKy9bXAAHC-uk4BTRGzYkBPtON281nB7tWEIget-OnOrjOA.png?r=387",
+    "href": "https://www.netflix.com/sg/title/81509368",
+    "trailer": "mObRUsA7dPY"
+  },
+  {
+    "id": "netflix-81287562",
+    "kind": "TV Show",
+    "title": "DAHMER",
+    "year": 2022,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "synopsis": "A dramatization of the Jeffrey Dahmer case examines the warnings that went unheeded and the lives lost in Milwaukee.",
+    "chart": "en-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbdtIoa_V951u5Jsqgd98oqw_BWVVz76odSN2dX2HUqvPMQbyvJsscqxUqHf0WzKij3syRzdqG6VixFh75nXzUI8RR-9BuhjK1TV.jpg?r=864",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABdd-i4lOFKkVLuZbi1s3J9MguSczckdA4W3jiq2pdn8M69pXABxgrIhmtEfs5BDXvK-hxeRkLbhpdTQELvpZ0Lc0ikIzvavKeb50p2Qg2s4.png?r=151",
+    "href": "https://www.netflix.com/sg/title/81287562",
+    "previews": false
+  },
+  {
+    "id": "netflix-80232398",
+    "kind": "TV Show",
+    "title": "Bridgerton",
+    "year": 2020,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "In Regency London, the Bridgerton siblings navigate courtship under the watchful eye of an anonymous gossip writer.",
+    "chart": "en-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaEnpeQW5tgVwkDrCo95-TGnPtibp2Z6NEzheUH9-UoRKzqDhL78bvf3SLt2e0H5Qo-CemEu2Wwj3-sm_O9nNvJpLuRMGjOEMURk.jpg?r=c70",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABfVU7zjh03AHxcLoJG7PG1PEmr4YJU5fGudenULfNbU_Me_0qwU1s-iRVUJVMMgtxAsBETyWxoiVLLZeqwCS73MADeRvBDKJ98ghjwN7hfo.png?r=eb8",
+    "href": "https://www.netflix.com/sg/title/80232398",
+    "trailer": "IqaXNwAzSmQ"
+  },
+  {
+    "id": "netflix-80234304",
+    "kind": "TV Show",
+    "title": "The Queen's Gambit",
+    "year": 2020,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "Beth Harmon first learns chess in an orphanage basement. The higher she climbs, the harder it gets to keep her life together.",
+    "chart": "en-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSK5lmNR7RSrSX4h2NAH_Z6RgncYMrFfCUCobWldi_ftN7hIZUKVlbKXH4FjBjuZvsDenf541-WtEHUolgn3gAf_Ck9Jaj4i_V9P.jpg?r=736",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABahagEwUPzvww9_g9brwex8FSVTXEgUVYm11UbAdWoaI_lYCG9K_KVYZCKRaWxziZmm2Ouvqu3pb7WFjULAtfLUXxkTvgQDjvJWcKJ5YE1g.png?r=373",
+    "href": "https://www.netflix.com/sg/title/80234304",
+    "previews": true
+  },
+  {
+    "id": "netflix-81040344",
+    "kind": "TV Show",
+    "title": "Squid Game",
+    "year": 2021,
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
+    "synopsis": "Players in desperate need of money enter a secret contest. The first round reveals the price of losing.",
+    "chart": "world-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcLaEOs_lxVRDkGymPc0ZSiEPszCyFbMYNlwWc3zK0FXKM6I-5KCSvxKhC7ms86vsAbiQ7Eh_Lv_PEg03M_4FP374hUerHVAHY-F.jpg?r=002",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABdmlSpvkfjzPGhtmHxTyOHUrv1we9Bvh97eZPSkIaXC-WnEr4973lXAjJdD6h6_JNjgmy9pcGb34okif-2SYsvbIpYWifhbOf6ueidKT65I.png?r=438",
+    "href": "https://www.netflix.com/sg/title/81040344",
+    "trailer": "oqxAJKy0ii4"
+  },
+  {
+    "id": "netflix-80192098",
+    "kind": "TV Show",
+    "title": "Money Heist",
+    "year": 2017,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "An elusive mastermind assembles a crew of strangers for an audacious robbery in Madrid.",
+    "chart": "world-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcvKK24oYP5WJdBenaHkHJlb4QB87GUGoUPw0ir7TU-za1RoOqF2KDErMGUV2Gu2tGCi6OqIVhKgiIvVPYndtiP3rKtMNhw6lnXy.jpg?r=638",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABeoI7tObcRJCGJJ1N5j3JU-Nn8NoZDAGomgwfKbXbAQkD6KJstQUDNzYorLxYCVyNhMYqCHCsv-yNicmy1Xfztpy6UuguvkKIGy-2QBurIM.png?r=141",
+    "href": "https://www.netflix.com/sg/title/80192098",
+    "trailer": "p_PJbmrX4uk"
+  },
+  {
+    "id": "netflix-80994082",
+    "kind": "TV Show",
+    "title": "Lupin",
+    "year": 2021,
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "synopsis": "Parisian thief Assane Diop borrows a few tricks from his favorite fictional hero to clear his father’s name.",
+    "chart": "world-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABc42_ammCSFqlP1G601eg97RXX62YyiQp1o51UJXSh8iyL8RswrRkvvsVIg_vtB0H015R0V92UxrRwkvjwdUwDW-wM7bSXbmz63a.jpg?r=49a",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbaBc4A5kuzoxCsoULKMVv7B8Zkz5ei_rwI2CVgMf8vMstZ0tHGb2eranQFnqv8tW234c_piEBUv8dYEXNMpEn9-KSIGyYQENiTpzyvrQWA.png?r=fcc",
+    "href": "https://www.netflix.com/sg/title/80994082",
+    "trailer": "ga0iTWXCGa0"
+  },
+  {
+    "id": "netflix-81640070",
+    "kind": "TV Show",
+    "title": "La Palma",
+    "year": 2024,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "A scientist spots warning signs on a volcanic island where a family has just arrived for the holidays.",
+    "chart": "world-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWTi7Q_Q0zKVTAwl1lToj0yesv_kwGgZhHiAg2HqsinvWLEUx_Qr17bUISHsH9dKpBOhVbR94F3dVIgYlVlfh8IgPI-H_rbNz8CX.jpg?r=96b",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABfVhCdkOtFUMawg3LrWhNBqc9U8vhvWbCBIkaJcvyYf7mQmbADGQy1dWth8BELSDAcZy70iwJ3vYDN-nN3gsXEOILHgJ-ingmBzye7g0WH8.png?r=46e",
+    "href": "https://www.netflix.com/sg/title/81640070",
+    "trailer": "2zFVoLQyWjc"
+  },
+  {
+    "id": "netflix-81947300",
+    "kind": "TV Show",
+    "title": "Teach You a Lesson",
+    "year": 2026,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "synopsis": "A team of inspectors takes on the cases ordinary school authorities can no longer handle.",
+    "chart": "world-tv",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWThoxdmClcuBB2gH48RYSJ0SRy0FQxlDWsizGFFUZXgY4wE8-ipN4hqtLTJpvcnMWrbNlnsdYy5pFebwEb_5DbgmRsO-aMDbTvC.jpg?r=db2",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABZoEkMOItXbUWO4dPBXuzNyIjJFrUiDzD3lRgjIkm_wcmvOkVXQpH2K8HandSwTL9Ck-HyNc-XglYLNCjEDC88wd4fSxl2cT1AMORgdQkx0.png?r=37e",
+    "href": "https://www.netflix.com/sg/title/81947300",
+    "trailer": "LdezlX84py0"
+  },
+  {
+    "id": "netflix-81245455",
+    "kind": "Movie",
+    "title": "Troll",
+    "year": 2022,
+    "minutes": 104,
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "synopsis": "Something enormous stirs beneath a Norwegian mountain. A scientist must reconsider the legends she grew up with.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUwNLPh_XwAdi58dEC2hzbMyKg0sygDh2dBQV-BdWHUC5lnMge7D0T5rMcAJ2Aq3uB_qKhS-umbLp12aqngv22PeqOgtlkphqH3E.jpg?r=52e",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABal9d7uxgPTR2-2yvwt63N_gR1FkG-EVto63u8qGOoq77OlxR4Uhrpa7R-hWfq3vpotX72gmA1PhoplWHTSIbh_s0lzdd0r4hjK_dszLnGw.png?r=0e7",
+    "href": "https://www.netflix.com/sg/title/81245455",
+    "trailer": "AiohkY_XQYQ"
+  },
+  {
+    "id": "netflix-81210788",
+    "kind": "Movie",
+    "title": "Under Paris",
+    "year": 2024,
+    "minutes": 104,
+    "genres": [
+      "Thriller",
+      "Action"
+    ],
+    "synopsis": "With a race in the Seine only days away, a marine researcher discovers a shark beneath the streets of Paris.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUgT0vMBRcRHKgeU8s7Anp7qyHm992V1IAUUxHcJdQoUsK98Z5zAkfn_rU4eLkl-VJu3tz_HF59dNQ5rMU8L2rCXLGsMnnAglvuL.jpg?r=7bf",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABRBOwy7o3DhlTPfwaYxiSLD0o7gJA-_Gt01VxkD_om8IpOsBJ_PQXnSnZDrxiIdjV7aT6C-5RsDgH0Nqjm3LUygWMUjEnec7mjCKFJ_JIj8.png?r=f96",
+    "href": "https://www.netflix.com/sg/title/81210788",
+    "trailer": "jnCefPQIH98"
+  },
+  {
+    "id": "netflix-81268316",
+    "kind": "Movie",
+    "title": "Society of the Snow",
+    "year": 2024,
+    "minutes": 146,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "synopsis": "After a flight goes down in the Andes, its survivors make harrowing choices while waiting for a rescue that may never come.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABe793oSkcdJg1eMRtHPOR3feR_JnyaVYD2Huk1dUF414GChzJxGjNJPEhAnSciGrglNqT4MiVv_BC_eLZFAZHeYQvDhdKWb0nnAa.jpg?r=393",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABe5vRa__Ndouk9Bd40rDcxOsWAtwJbSLavIiqMpi14OyDkPK6IT8k0lQT8iZxiKN2EoFedfyO0AV-8gPWKBuwiv9syOJX9r4KOoCojM1oPI.png?r=289",
+    "href": "https://www.netflix.com/sg/title/81268316",
+    "trailer": "pDak4qLyF4Q"
+  },
+  {
+    "id": "netflix-81571720",
+    "kind": "Movie",
+    "title": "Exterritorial",
+    "year": 2025,
+    "minutes": 109,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "A mother searches a consulate for her missing son, even as everyone around her insists he was never there.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQSJcl1CCMAHa3PbRsbU38sIMwg6LYEcNA_R-ziu6RA7IaIAUluSWBaomuKUYRL8qL1a9RFkRyp2uVvQyejruLqCJmxmPF61ldaJ.jpg?r=cbd",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABZkIwuJgXtxbtjcj3SbG_gSU6ntyWE7mzxMauCp-8oMU5IOS351WAvxryOKaw1FSWGWYtE6MIeMbdrbt5eTw_h8wsAiF17GWpChDGrmEl6Y.png?r=fac",
+    "href": "https://www.netflix.com/sg/title/81571720",
+    "trailer": "tlLsFEDHtWs"
+  },
+  {
+    "id": "netflix-81579978",
+    "kind": "Movie",
+    "title": "The Great Flood",
+    "year": 2025,
+    "minutes": 109,
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "synopsis": "Floodwater rises through an apartment tower as a mother tries to get her son to safety and answer an urgent call.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXYkCRZ16jZL8qqsJuJo89bDMeM6VtVvZ9nwsnaKkQlP2YE0iurkPfP2oXZhpP4-tOjLLPuhwuXiSXoa7_8QMSnLtXyTe8Gg6Gie.jpg?r=a1a",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABap3ssnJiDPyWvvp9YY9M33vK9AIijUFUka65t0si7008SHoP_dD41snNUqItgOyBkXp7mKMJpE80mf-CkfaGH-ONKdIq-sgVrj0Vqlqj9g.png?r=1b8",
+    "href": "https://www.netflix.com/sg/title/81579978",
+    "trailer": "SYF0MxHVAR0"
+  },
+  {
+    "id": "netflix-81449034",
+    "kind": "Movie",
+    "title": "Nowhere",
+    "year": 2023,
+    "minutes": 109,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "A woman fleeing her country finds herself alone at sea, pregnant and sealed inside a freight container.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTpuzE0DAd_imHQbsvUV9TjERAQ7r1GZoPxXnobdXruwQxlmdNo7jnHNKH7v6L045AAP0pbM1W-UCOtLXLCEZIf4FoQmRAMAhilT.jpg?r=493",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABROmmUo4SFVHb8xftZ_wWJ2TInbPli7PdiNU6TI-hDx5xr0ZbjBAL61A0hdW-8NLamnfHeZoBD-4yS50irXB8KAYFTEEC50jeSaavCDBIwE.png?r=45a",
+    "href": "https://www.netflix.com/sg/title/81449034",
+    "trailer": "KDUtdcU10YA"
+  },
+  {
+    "id": "netflix-81128579",
+    "kind": "Movie",
+    "title": "The Platform",
+    "year": 2019,
+    "minutes": 94,
+    "genres": [
+      "Sci-Fi",
+      "Horror"
+    ],
+    "synopsis": "A feast travels down a tower one floor at a time. By the time it reaches the bottom, very little remains.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfYmDgVLt7dxNEge72muf_kQqecfbMeNsDkAnjIkz_Hqs2m1ZCYHpa1L-U-d4Drhxe7jpoFk9yu7OB8tXKafvLDM5-0ZkrRLHKPO.jpg?r=0fa",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABVpo7ND3pZTqjetIiICS1FU8ryb3mBRx6p-9UrYrtkKHwDrwrmxdoOFiOpU9Xc7WNhcuhdrVfHq7FlZcma1bJa3WTkqoSRQbzHQs2DAbT1Q.png?r=280",
+    "href": "https://www.netflix.com/sg/title/81128579",
+    "trailer": "RlfooqeZcdY"
+  },
+  {
+    "id": "netflix-81936018",
+    "kind": "Movie",
+    "title": "Counterattack",
+    "year": 2025,
+    "minutes": 85,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "A rescue puts a captain and his squad in the sights of a cartel determined to settle the score.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSSkFtHFtbG5m3nGzLuLJPuLmFKsXU-icDKqEArgFuuWT05qrClHnBufHVVKbJlRR2hJnYh0QNBN8TYNVNYeJomRxiGmFqNv_BO0.jpg?r=651",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABVJN6XjMs_3H54umdRC9f30Fv3Jw6eMSMR6DA6Rn8zHMR3LcclgJUU0Z4eiy4MJwOoJSmjQUgWy8QUgaDX-kThmdvTaQOuk-GxSn1oa41u0.png?r=d3d",
+    "href": "https://www.netflix.com/sg/title/81936018",
+    "previews": true
+  },
+  {
+    "id": "netflix-81752951",
+    "kind": "Movie",
+    "title": "Ad Vitam",
+    "year": 2025,
+    "minutes": 98,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "A former agent’s past resurfaces when intruders attack his family and take his wife.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWhg9iOt3f1fTZVBDS7VojqkGzGLx7s7SpnbYMTTlaoLzRdRpV78bpkKaGqoJgB3SVCjMpA_1ERorQv_M9JsgYJA0oOwhxqNXm1-.jpg?r=8f8",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABVKKMCYSty5W1DKgwfuqHbaO_t3nTshbBoIKWQdrtk3-m22EJ6IrBNLl8xq1thXYE2aGoQxAOOHxkNmL0l5H2i3jSe8SOQf621blQuWAmPg.png?r=8bc",
+    "href": "https://www.netflix.com/sg/title/81752951",
+    "trailer": "gMmF9uWqzK8"
+  },
+  {
+    "id": "netflix-81731553",
+    "kind": "Movie",
+    "title": "Brick",
+    "year": 2025,
+    "minutes": 101,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "synopsis": "A couple wakes to find their apartment sealed behind brick. Getting out means working with neighbors they barely know.",
+    "chart": "world-films",
+    "art": "https://dnm.nflximg.net/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfrEjhYJOT_y0STYIF-q1QJriS66P_qlCNUOHz8WBOuOlGDDPTE6bSEQNsOrW-bBv4qTrhpyrH3-M6srcdvj3MramO5aKzu6v-TO.jpg?r=807",
+    "logo": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABZt9JyxoiXn16Gw9Wm53AUmhKC4kWdMANy_rkiwNwQwdT1STCCMTDc7eNAeugkDRiRmcPjEGLOhkpHF8IBPoWDsVPfFSFmUQOR9cpYbRGcA.png?r=2af",
+    "href": "https://www.netflix.com/sg/title/81731553",
+    "trailer": "fmi4Qc-cvis"
+  }
+]

@@ -1,11 +1,11 @@
 @media (hover:hover) {
-  nav button:hover { color: #bbb }
-  .btn.primary:hover { background: #ddd }
-  .btn.secondary:hover, .popover button:hover { background: #444 }
+  nav button:hover { color: var(--aqua) }
+  .btn.primary:hover { background: #114fce }
+  .btn.secondary:hover, .popover button:hover { background: #264570 }
   .icon:hover, .scroll-btn:hover { background: #ffffff26 }
-  .list-btn:hover { border-color: white }
-  .text-button:hover, a:hover { color: #ccc; text-decoration: underline }
-  .card:hover { transform: scale(1.037); z-index: 1; box-shadow: 0 4px 14px #000a }
+  .list-btn:hover { border-color: var(--aqua) }
+  .text-button:hover, a:hover { color: var(--aqua); text-decoration: underline }
+  .card:hover { transform: scale(1.037); z-index: 1; box-shadow: 0 0 0 2px #56e8f6aa, 0 4px 14px #000a }
   .dot:hover::before { background: #ddd }
 }
 @media (max-width:1170px) {
@@ -23,7 +23,7 @@
   .hero .charge { width: 49vw }
   .hero-bg.bg-charge { object-position: 35% }
   .hero { height: 510px }
-  .hero::before { background: linear-gradient(90deg, #050505ed, #05050565 55%, transparent) }
+  .hero::before { background: linear-gradient(90deg, #050c20f2, #05102791 55%, transparent) }
   .hero-nav { bottom: 6vw }
   .hero-copy p { font-size: 15px }
   .hero .sprite-fright { font-size: .78em }
@@ -54,8 +54,8 @@
   .hero-bg { object-position: 67% center; height: 72% }
   .hero-bg.bg-charge { object-position: 56% center }
   .hero-bg.bg-sintel { object-position: 86% center }
-  .hero::before { background: linear-gradient(transparent 17%, #05050533 38%, #101010 72%) }
-  .hero::after { background: linear-gradient(transparent 28%, #10101040 40%, #101010 77%) }
+  .hero::before { background: linear-gradient(transparent 17%, #040e263d 38%, var(--night) 72%) }
+  .hero::after { background: linear-gradient(transparent 28%, #070f2040 40%, var(--night) 77%) }
   .hero-copy { max-width: none; width: 100%; text-align: center }
   .hero-copy p { font-size: 14px; margin: 13px auto 20px; line-height: 1.45; text-wrap: balance; max-width: 31em }
   .hero h1 { margin: 12px auto 16px; font-size: min(15vw,80px) }
@@ -84,6 +84,11 @@
   .detail-content { margin-top: -36px }
   .detail-content .text-button { font-size: 13px }
   .detail-content .btn { padding: 0 18px }
+  .netflix-details .btn { font-size: 14px; padding-inline: 12px }
+  .netflix-details .actions { gap: 9px; --button: 40px }
+  .netflix-details .primary { flex: 1 }
+  .netflix-details .secondary { order: 3; flex: 1 0 100% }
+  .filters select { max-width: 43vw; font-size: 14px }
   .volume { display: none }
   .control-row select { padding: 6px; font-size: 13px }
   .player-top { gap: 8px; padding-top: 16px }

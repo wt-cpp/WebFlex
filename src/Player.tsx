@@ -123,7 +123,7 @@ export function Player({ film, start, close, save }: PlayerProps) {
       <div className="controls">
         <div className="timeline">
           <input aria-label="Seek" type="range" min="0" max={duration} step="0.1" value={position}
-            style={{background: 'linear-gradient(to right, #e50914 ' + position / duration * 100 + '%, #ffffff59 0)'}}
+            style={{background: 'linear-gradient(to right, var(--aqua) ' + position / duration * 100 + '%, #ffffff59 0)'}}
             onChange={e => { video.current!.currentTime = Number(e.target.value); wake() }} />
           <span>{clock(position)} / {clock(duration)}</span>
         </div>
