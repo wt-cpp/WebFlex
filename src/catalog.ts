@@ -2,6 +2,7 @@ import streams from './streams.json' with { type: 'json' }
 import charts from './discover.json' with { type: 'json' }
 
 export interface Film {
+  media?: import('./media').Media
   id: string
   title: string
   year?: number
@@ -69,7 +70,23 @@ export const featured = films.filter(f => ['charge', 'spring', 'sintel', 'sprite
 export const releases = [...films].sort((a, b) => b.year! - a.year!)
 // External titles have no video source and cannot be passed to the local player.
 export type NetflixTitle = typeof charts[number]
-export type CatalogItem = Film | NetflixTitle
+export interface LiveTitle {
+  id:string
+  title:string
+  year?:number
+  genres:string[]
+  synopsis:string
+  art:string
+  poster?:string
+  provider:'TMDB'|'Jikan'
+  kind:'Movie'|'TV Show'
+  trailer?:string
+  rating?:number
+  cast?:string[]
+  episodes?:number
+  minutes?:number
+}
+export type CatalogItem = Film | NetflixTitle | LiveTitle
 export const movies = charts.filter(f => f.kind === 'Movie')
 export const shows = charts.filter(f => f.kind === 'TV Show')
 export const sgMovies = movies.filter(f => f.chart === 'sg-films')

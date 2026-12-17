@@ -3,6 +3,7 @@ import { expect, test, type Page } from '@playwright/test'
 const button = (page: Page, name: string) => page.getByRole('button', {name, exact: true})
 
 test.beforeEach(async ({page}) => {
+  await page.route('**/api/config',route=>route.fulfill({json:{sources:[]}}))
   await page.goto('/')
 })
 
@@ -26,9 +27,9 @@ test('browse, filter, search, switch profiles and save a movie', async ({page}) 
   await expect(page.locator('.card')).toHaveCount(1)
   await expect(button(page, 'Sprite Fright')).toBeVisible()
   await button(page, 'Search').click()
-  await page.getByRole('searchbox').fill('steel')
+  await page.getByLabel('Search movies and shows').fill('steel')
   await expect(button(page, 'Tears of Steel')).toBeVisible()
-  await page.getByRole('searchbox').fill('does not exist')
+  await page.getByLabel('Search movies and shows').fill('does not exist')
   await expect(page.getByText('No matches found')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(page.getByRole('heading', {name:'Movies'})).toBeVisible()
@@ -57,7 +58,7 @@ test('responsive pages fit without horizontal document scrolling', async ({page}
   await page.locator('.mobile-menu').getByText('Local Videos').click()
   await expect(button(page, 'Add videos')).toBeEnabled()
   await button(page, 'Search').click()
-  await expect(page.getByRole('searchbox')).toBeFocused()
+  await expect(page.getByLabel('Search movies and shows')).toBeFocused()
 })
 
 test('local import preserves bytes, survives reload and can be removed', async ({page}) => {
@@ -136,7 +137,7 @@ test('Netflix discovery, trailers and watchlist stay distinct from local playbac
   await page.getByLabel('Filter by source').selectOption('Netflix')
   await expect(page.locator('.card')).toHaveCount(30)
   await button(page, 'Search').click()
-  await page.getByRole('searchbox').fill('spiderman')
+  await page.getByLabel('Search movies and shows').fill('spiderman')
   await button(page, 'Spider-Man: Brand New Day').click()
   await expect(dialog.getByText('2h 25m')).toBeVisible()
   await expect(dialog.getByRole('link', {name: 'Watch on Netflix'})).toHaveAttribute('href', 'https://www.netflix.com/sg/title/82647423')

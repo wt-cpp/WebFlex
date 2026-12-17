@@ -18,3 +18,4 @@ media/
 *.m4v
 *.srt
 *.vtt
+!.env.example

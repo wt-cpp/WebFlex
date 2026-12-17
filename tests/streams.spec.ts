@@ -4,6 +4,7 @@ import { films } from '../src/catalog'
 test.describe.configure({ mode: 'parallel' })
 // The Blender playback tests don't depend on remote Netflix artwork.
 test.beforeEach(async ({page}) => {
+  await page.route('**/api/config',route=>route.fulfill({json:{sources:[]}}))
   await page.route('https://dnm.nflximg.net/**', route => route.abort())
 })
 for (const film of films) {

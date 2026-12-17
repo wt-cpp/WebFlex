@@ -1,0 +1,15 @@
+*
+!package.json
+!package-lock.json
+!index.html
+!*.config.ts
+!tsconfig.json
+!src/
+!tests/
+!public/
+!server/
+**/.env*
+**/media/
+**/*.mp4
+**/*.mkv
+**/*.webm

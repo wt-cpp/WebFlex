@@ -1,0 +1,17 @@
+.hero h1.dynamic {font:800 clamp(24px,3.5vw,72px)/1.06 Inter;letter-spacing:-.04em;overflow-wrap:anywhere}
+.hero h1.dynamic,.hero-copy p,.live-title {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.live-title {width:100%;padding-inline:6%;margin-bottom:5%;text-align:left;font:700 clamp(13px,6cqw,22px)/1.18 Inter;-webkit-line-clamp:2;text-shadow:0 1px 5px #000}
+.picture:has(.live-title)::after {background:linear-gradient(transparent 18%,#020b1dee)}
+.heart {font-size:20px}
+.heart[aria-pressed=true],.availability {color:var(--aqua)}
+.popover {max-height:calc(100dvh - 88px);overflow-y:auto}
+.details .actions {flex-wrap:wrap}
+.episode,.more-feed,.pref,.sync-error {display:flex;align-items:center;gap:10px;padding:12px 16px;background:#132746;border-radius:7px;margin-top:12px;text-align:left}
+.more-feed:hover,.episode:hover {background:#164b83}
+.feed-tools {display:flex;gap:10px;flex-wrap:wrap;margin:22px var(--gutter)}
+.shelves .more-feed,.pref {margin:16px var(--gutter)}
+.sync-error {position:fixed;bottom:20px;left:5%;z-index:80}
+.bones {height:clamp(68px,10vw,190px);margin:16px var(--gutter);background:repeating-linear-gradient(90deg,#122540 0 18%,transparent 18% 20%);width:calc(100% - 2 * var(--gutter));border-radius:8px}
+@media(max-width:1150px){header nav {display:none}.mobile-menu {display:flex}.mobile-menu .popover {left:0;right:auto}}
+@media(max-width:620px){.hero .heart{display:none}.hero h1.dynamic{font-size:24px}.hero-nav .dot{max-width:22px}.hero-copy p{max-height:4.5em}}
+footer img {width:112px;height:auto;margin-bottom:14px}

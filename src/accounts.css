@@ -1,0 +1,12 @@
+.account { padding: clamp(22px,5vw,48px); color: white; background:#0b1628; overflow-wrap:anywhere }
+.account h2 { margin:0 34px 20px 0 }
+.account h3 { margin:24px 0 12px }
+.account p { color:#bbcee7; line-height:1.6; margin:12px 0 }
+.account fieldset { border:0; min-width:0; padding:0; margin:0 }
+.account label { display:block; margin:14px 0 }
+.account input:not([type=checkbox]), .account select { display:block; width:100%; background:#111e33; color:white; margin-top:6px; padding:12px; border:1px solid #536d8b; border-radius:6px; font:inherit }
+.account input[type=checkbox] { width:18px; height:18px; vertical-align:middle; margin-right:10px }
+.account button { margin:4px 8px 4px 0; border-radius:6px; color:white; padding:12px 16px; background:#154997 }
+.account button:hover { background:#205cba }
+.account :disabled { opacity:.65 }
+.account :focus-visible { outline:2px solid #60e5ee; outline-offset:3px }
